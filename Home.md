@@ -1,5 +1,7 @@
 # Welcome to the Database Modeling Excel wiki!
 
+Screenshots:
+![screenshot](https://github.com/snyang/DatabaseModelingExcel/blob/master/screenshot_table.png)
 Current release: 7.0 Production Release
 
 Author: Yang Ning (Steven)
@@ -24,10 +26,10 @@ In the workbook, you can define database, generate DDL scripts, and import datab
 ###    News
         Version 7.0 was released on 2014/10/10
 
+###    Main Features
 
 Database Modeling Excel can help you to design database schema.
 
-###    Main Features
 +    Supported Databases
         DB2
         MariaDB
